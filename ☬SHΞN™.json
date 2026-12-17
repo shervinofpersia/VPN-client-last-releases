@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T04:13:26Z",
+  "generated_at": "2026-12-17T12:12:58Z",
   "total_clients": 21,
-  "successful": 21,
-  "failed": 0,
+  "successful": 17,
+  "failed": 4,
   "clients": [
     {
       "id": "v2rayng",
@@ -23,70 +23,70 @@
             "size": 32462388,
             "size_formatted": "31.0 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_arm64-v8a.apk",
-            "downloads": 248765
+            "downloads": 250323
           },
           {
             "filename": "v2rayNG_2.3.15-fdroid_armeabi-v7a.apk",
             "size": 33004234,
             "size_formatted": "31.5 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_armeabi-v7a.apk",
-            "downloads": 19279
+            "downloads": 19387
           },
           {
             "filename": "v2rayNG_2.3.15-fdroid_universal.apk",
             "size": 71869421,
             "size_formatted": "68.5 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_universal.apk",
-            "downloads": 46908
+            "downloads": 47247
           },
           {
             "filename": "v2rayNG_2.3.15-fdroid_x86.apk",
             "size": 34031118,
             "size_formatted": "32.5 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86.apk",
-            "downloads": 5237
+            "downloads": 5262
           },
           {
             "filename": "v2rayNG_2.3.15-fdroid_x86_64.apk",
             "size": 33514211,
             "size_formatted": "32.0 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_x86_64.apk",
-            "downloads": 6228
+            "downloads": 6269
           },
           {
             "filename": "v2rayNG_2.3.15_arm64-v8a.apk",
             "size": 32462468,
             "size_formatted": "31.0 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_arm64-v8a.apk",
-            "downloads": 354209
+            "downloads": 357079
           },
           {
             "filename": "v2rayNG_2.3.15_armeabi-v7a.apk",
             "size": 33004314,
             "size_formatted": "31.5 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_armeabi-v7a.apk",
-            "downloads": 18260
+            "downloads": 18345
           },
           {
             "filename": "v2rayNG_2.3.15_universal.apk",
             "size": 71869497,
             "size_formatted": "68.5 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_universal.apk",
-            "downloads": 79849
+            "downloads": 80575
           },
           {
             "filename": "v2rayNG_2.3.15_x86.apk",
             "size": 34031194,
             "size_formatted": "32.5 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86.apk",
-            "downloads": 4041
+            "downloads": 4063
           },
           {
             "filename": "v2rayNG_2.3.15_x86_64.apk",
             "size": 33514283,
             "size_formatted": "32.0 MB",
             "download_url": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_x86_64.apk",
-            "downloads": 8986
+            "downloads": 9037
           }
         ]
       }
@@ -110,70 +110,70 @@
             "size": 142814357,
             "size_formatted": "136.2 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.zip",
-            "downloads": 72202
+            "downloads": 72965
           },
           {
             "filename": "v2rayN-linux-arm64.zip",
             "size": 134147380,
             "size_formatted": "127.9 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-arm64.zip",
-            "downloads": 15064
+            "downloads": 15240
           },
           {
             "filename": "v2rayN-macos-64.zip",
             "size": 144964687,
             "size_formatted": "138.2 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.zip",
-            "downloads": 16673
+            "downloads": 16751
           },
           {
             "filename": "v2rayN-macos-arm64.zip",
             "size": 137451000,
             "size_formatted": "131.1 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-arm64.zip",
-            "downloads": 31736
+            "downloads": 31863
           },
           {
             "filename": "v2rayN-windows-64-desktop.zip",
             "size": 144735873,
             "size_formatted": "138.0 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64-desktop.zip",
-            "downloads": 453517
+            "downloads": 455185
           },
           {
             "filename": "v2rayN-windows-64.zip",
             "size": 168730000,
             "size_formatted": "160.9 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-64.zip",
-            "downloads": 770538
+            "downloads": 775251
           },
           {
             "filename": "v2rayN-windows-86-desktop.zip",
             "size": 145408272,
             "size_formatted": "138.7 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86-desktop.zip",
-            "downloads": 18753
+            "downloads": 18910
           },
           {
             "filename": "v2rayN-windows-86.zip",
             "size": 141128830,
             "size_formatted": "134.6 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-86.zip",
-            "downloads": 18518
+            "downloads": 18656
           },
           {
             "filename": "v2rayN-windows-arm64-desktop.zip",
             "size": 134940538,
             "size_formatted": "128.7 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64-desktop.zip",
-            "downloads": 16075
+            "downloads": 16138
           },
           {
             "filename": "v2rayN-windows-arm64.zip",
             "size": 155862162,
             "size_formatted": "148.6 MB",
             "download_url": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-windows-arm64.zip",
-            "downloads": 18600
+            "downloads": 18669
           }
         ]
       }
@@ -197,133 +197,133 @@
             "size": 67260345,
             "size_formatted": "64.1 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-arm64.apk",
-            "downloads": 66103
+            "downloads": 66573
           },
           {
             "filename": "Hiddify-Android-arm7.apk",
             "size": 65520115,
             "size_formatted": "62.5 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-arm7.apk",
-            "downloads": 9606
+            "downloads": 9677
           },
           {
             "filename": "Hiddify-Android-universal.apk",
             "size": 187973042,
             "size_formatted": "179.3 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-universal.apk",
-            "downloads": 52110
+            "downloads": 52728
           },
           {
             "filename": "Hiddify-Android-x86_64.apk",
             "size": 70429596,
             "size_formatted": "67.2 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-x86_64.apk",
-            "downloads": 9839
+            "downloads": 9951
           },
           {
             "filename": "Hiddify-Debian-arm64.deb",
             "size": 54700510,
             "size_formatted": "52.2 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Debian-arm64.deb",
-            "downloads": 1728
+            "downloads": 1750
           },
           {
             "filename": "Hiddify-Debian-x64.deb",
             "size": 57827856,
             "size_formatted": "55.1 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Debian-x64.deb",
-            "downloads": 16600
+            "downloads": 16796
           },
           {
             "filename": "Hiddify-iOS.ipa",
             "size": 117699653,
             "size_formatted": "112.2 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
-            "downloads": 11972
+            "downloads": 12196
           },
           {
             "filename": "Hiddify-Linux-arm64.AppImage",
             "size": 69876232,
             "size_formatted": "66.6 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-arm64.AppImage",
-            "downloads": 1264
+            "downloads": 1281
           },
           {
             "filename": "Hiddify-Linux-arm64.AppImage.tar.gz",
             "size": 69307104,
             "size_formatted": "66.1 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-arm64.AppImage.tar.gz",
-            "downloads": 1013
+            "downloads": 1021
           },
           {
             "filename": "Hiddify-Linux-x64.AppImage",
             "size": 73644536,
             "size_formatted": "70.2 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-x64.AppImage",
-            "downloads": 10041
+            "downloads": 10138
           },
           {
             "filename": "Hiddify-Linux-x64.AppImage.tar.gz",
             "size": 73069200,
             "size_formatted": "69.7 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Linux-x64.AppImage.tar.gz",
-            "downloads": 1324
+            "downloads": 1334
           },
           {
             "filename": "Hiddify-MacOS-Installer.pkg",
             "size": 125540614,
             "size_formatted": "119.7 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS-Installer.pkg",
-            "downloads": 5320
+            "downloads": 5421
           },
           {
             "filename": "Hiddify-MacOS.dmg",
             "size": 125188029,
             "size_formatted": "119.4 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS.dmg",
-            "downloads": 136407
+            "downloads": 138291
           },
           {
             "filename": "Hiddify-rpm-arm64.rpm",
             "size": 65180452,
             "size_formatted": "62.2 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-arm64.rpm",
-            "downloads": 546
+            "downloads": 559
           },
           {
             "filename": "Hiddify-rpm-x64.rpm",
             "size": 68637690,
             "size_formatted": "65.5 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-x64.rpm",
-            "downloads": 2086
+            "downloads": 2114
           },
           {
             "filename": "Hiddify-Windows-Portable-x64.zip",
             "size": 70480719,
             "size_formatted": "67.2 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Portable-x64.zip",
-            "downloads": 32454
+            "downloads": 32754
           },
           {
             "filename": "Hiddify-Windows-Setup-x64.exe",
             "size": 51208848,
             "size_formatted": "48.8 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.exe",
-            "downloads": 223522
+            "downloads": 225574
           },
           {
             "filename": "Hiddify-Windows-Setup-x64.Msix",
             "size": 71786050,
             "size_formatted": "68.5 MB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.Msix",
-            "downloads": 38477
+            "downloads": 39511
           },
           {
             "filename": "install.sh",
             "size": 13740,
             "size_formatted": "13.4 KB",
             "download_url": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/install.sh",
-            "downloads": 8532
+            "downloads": 8667
           }
         ]
       }
@@ -347,7 +347,7 @@
             "size": 73342686,
             "size_formatted": "69.9 MB",
             "download_url": "https://github.com/hiddify/HiddifyNG/releases/download/v6.0.4/HiddifyNG.apk",
-            "downloads": 394474
+            "downloads": 394481
           },
           {
             "filename": "HiddifyNG_arm64-v8a.apk",
@@ -399,35 +399,35 @@
             "size": 66816307,
             "size_formatted": "63.7 MB",
             "download_url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_arm64-v8a.apk",
-            "downloads": 8807
+            "downloads": 8894
           },
           {
             "filename": "MahsaNG_19_armeabi-v7a.apk",
             "size": 68205502,
             "size_formatted": "65.0 MB",
             "download_url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_armeabi-v7a.apk",
-            "downloads": 1387
+            "downloads": 1404
           },
           {
             "filename": "MahsaNG_19_universal.apk",
             "size": 185236414,
             "size_formatted": "176.7 MB",
             "download_url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_universal.apk",
-            "downloads": 2392
+            "downloads": 2412
           },
           {
             "filename": "MahsaNG_19_x86.apk",
             "size": 71669654,
             "size_formatted": "68.3 MB",
             "download_url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_x86.apk",
-            "downloads": 251
+            "downloads": 256
           },
           {
             "filename": "MahsaNG_19_x86_64.apk",
             "size": 70224288,
             "size_formatted": "67.0 MB",
             "download_url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_x86_64.apk",
-            "downloads": 418
+            "downloads": 424
           }
         ]
       }
@@ -451,28 +451,28 @@
             "size": 15252519,
             "size_formatted": "14.5 MB",
             "download_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-arm64-v8a.apk",
-            "downloads": 822221
+            "downloads": 822939
           },
           {
             "filename": "NekoBox-1.4.2-armeabi-v7a.apk",
             "size": 15509280,
             "size_formatted": "14.8 MB",
             "download_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-armeabi-v7a.apk",
-            "downloads": 85451
+            "downloads": 85524
           },
           {
             "filename": "NekoBox-1.4.2-x86.apk",
             "size": 16222828,
             "size_formatted": "15.5 MB",
             "download_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-x86.apk",
-            "downloads": 51272
+            "downloads": 51316
           },
           {
             "filename": "NekoBox-1.4.2-x86_64.apk",
             "size": 15934699,
             "size_formatted": "15.2 MB",
             "download_url": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-x86_64.apk",
-            "downloads": 63943
+            "downloads": 63993
           }
         ]
       }
@@ -496,28 +496,28 @@
             "size": 16029109,
             "size_formatted": "15.3 MB",
             "download_url": "https://github.com/MatsuriDayo/Matsuri/releases/download/0.6.5/Matsuri-0.6.5-arm64-v8a.apk",
-            "downloads": 81697
+            "downloads": 81699
           },
           {
             "filename": "Matsuri-0.6.5-armeabi-v7a.apk",
             "size": 16309823,
             "size_formatted": "15.6 MB",
             "download_url": "https://github.com/MatsuriDayo/Matsuri/releases/download/0.6.5/Matsuri-0.6.5-armeabi-v7a.apk",
-            "downloads": 27395
+            "downloads": 27396
           },
           {
             "filename": "Matsuri-0.6.5-x86.apk",
             "size": 17037818,
             "size_formatted": "16.2 MB",
             "download_url": "https://github.com/MatsuriDayo/Matsuri/releases/download/0.6.5/Matsuri-0.6.5-x86.apk",
-            "downloads": 14152
+            "downloads": 14153
           },
           {
             "filename": "Matsuri-0.6.5-x86_64.apk",
             "size": 16580581,
             "size_formatted": "15.8 MB",
             "download_url": "https://github.com/MatsuriDayo/Matsuri/releases/download/0.6.5/Matsuri-0.6.5-x86_64.apk",
-            "downloads": 10589
+            "downloads": 10590
           }
         ]
       }
@@ -541,28 +541,28 @@
             "size": 16124565,
             "size_formatted": "15.4 MB",
             "download_url": "https://github.com/SagerNet/SagerNet/releases/download/0.8.1-rc03/SN-0.8.1-rc03-arm64-v8a.apk",
-            "downloads": 130283
+            "downloads": 130287
           },
           {
             "filename": "SN-0.8.1-rc03-armeabi-v7a.apk",
             "size": 16387702,
             "size_formatted": "15.6 MB",
             "download_url": "https://github.com/SagerNet/SagerNet/releases/download/0.8.1-rc03/SN-0.8.1-rc03-armeabi-v7a.apk",
-            "downloads": 25246
+            "downloads": 25249
           },
           {
             "filename": "SN-0.8.1-rc03-x86.apk",
             "size": 17220867,
             "size_formatted": "16.4 MB",
             "download_url": "https://github.com/SagerNet/SagerNet/releases/download/0.8.1-rc03/SN-0.8.1-rc03-x86.apk",
-            "downloads": 8125
+            "downloads": 8128
           },
           {
             "filename": "SN-0.8.1-rc03-x86_64.apk",
             "size": 16717632,
             "size_formatted": "15.9 MB",
             "download_url": "https://github.com/SagerNet/SagerNet/releases/download/0.8.1-rc03/SN-0.8.1-rc03-x86_64.apk",
-            "downloads": 10026
+            "downloads": 10030
           }
         ]
       }
@@ -586,35 +586,35 @@
             "size": 47842472,
             "size_formatted": "45.6 MB",
             "download_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-arm64-v8a-release.apk",
-            "downloads": 42879
+            "downloads": 46468
           },
           {
             "filename": "cmfa-2.11.38-meta-armeabi-v7a-release.apk",
             "size": 47807725,
             "size_formatted": "45.6 MB",
             "download_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-armeabi-v7a-release.apk",
-            "downloads": 3068
+            "downloads": 3301
           },
           {
             "filename": "cmfa-2.11.38-meta-universal-release.apk",
             "size": 123124556,
             "size_formatted": "117.4 MB",
             "download_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk",
-            "downloads": 12255
+            "downloads": 13375
           },
           {
             "filename": "cmfa-2.11.38-meta-x86-release.apk",
             "size": 50008817,
             "size_formatted": "47.7 MB",
             "download_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-x86-release.apk",
-            "downloads": 841
+            "downloads": 907
           },
           {
             "filename": "cmfa-2.11.38-meta-x86_64-release.apk",
             "size": 49768600,
             "size_formatted": "47.5 MB",
             "download_url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-x86_64-release.apk",
-            "downloads": 1458
+            "downloads": 1575
           }
         ]
       }
@@ -638,805 +638,805 @@
             "size": 37062855,
             "size_formatted": "35.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-arm64-v8a.apk",
-            "downloads": 11703
+            "downloads": 12227
           },
           {
             "filename": "SFA-1.14.9-armeabi-v7a.apk",
             "size": 36918809,
             "size_formatted": "35.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-armeabi-v7a.apk",
-            "downloads": 488
+            "downloads": 515
           },
           {
             "filename": "SFA-1.14.9-legacy-android-5-arm64-v8a.apk",
             "size": 31462453,
             "size_formatted": "30.0 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-arm64-v8a.apk",
-            "downloads": 620
+            "downloads": 700
           },
           {
             "filename": "SFA-1.14.9-legacy-android-5-armeabi-v7a.apk",
             "size": 31996558,
             "size_formatted": "30.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-armeabi-v7a.apk",
-            "downloads": 199
+            "downloads": 210
           },
           {
             "filename": "SFA-1.14.9-legacy-android-5-universal.apk",
             "size": 107691985,
             "size_formatted": "102.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-universal.apk",
-            "downloads": 359
+            "downloads": 375
           },
           {
             "filename": "SFA-1.14.9-legacy-android-5-x86.apk",
             "size": 34007559,
             "size_formatted": "32.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-x86.apk",
-            "downloads": 166
+            "downloads": 173
           },
           {
             "filename": "SFA-1.14.9-legacy-android-5-x86_64.apk",
             "size": 33229345,
             "size_formatted": "31.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-legacy-android-5-x86_64.apk",
-            "downloads": 185
+            "downloads": 192
           },
           {
             "filename": "SFA-1.14.9-universal.apk",
             "size": 128839384,
             "size_formatted": "122.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-universal.apk",
-            "downloads": 1239
+            "downloads": 1303
           },
           {
             "filename": "SFA-1.14.9-x86.apk",
             "size": 40055413,
             "size_formatted": "38.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-x86.apk",
-            "downloads": 196
+            "downloads": 205
           },
           {
             "filename": "SFA-1.14.9-x86_64.apk",
             "size": 38995378,
             "size_formatted": "37.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-x86_64.apk",
-            "downloads": 377
+            "downloads": 391
           },
           {
             "filename": "SFA-version-metadata.json",
             "size": 54,
             "size_formatted": "54 B",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-version-metadata.json",
-            "downloads": 35633
+            "downloads": 37645
           },
           {
             "filename": "SFI-1.14.9-iphoneos-arm64.deb",
             "size": 30427396,
             "size_formatted": "29.0 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFI-1.14.9-iphoneos-arm64.deb",
-            "downloads": 200
+            "downloads": 216
           },
           {
             "filename": "SFI-1.14.9-iphoneos-arm64e.deb",
             "size": 30415284,
             "size_formatted": "29.0 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFI-1.14.9-iphoneos-arm64e.deb",
-            "downloads": 119
+            "downloads": 124
           },
           {
             "filename": "SFL-1.14.9-aarch64.pkg.tar.zst",
             "size": 119999910,
             "size_formatted": "114.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-aarch64.pkg.tar.zst",
-            "downloads": 106
+            "downloads": 108
           },
           {
             "filename": "SFL-1.14.9-aarch64.rpm",
             "size": 104685737,
             "size_formatted": "99.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-aarch64.rpm",
-            "downloads": 86
+            "downloads": 89
           },
           {
             "filename": "SFL-1.14.9-amd64.deb",
             "size": 113092094,
             "size_formatted": "107.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-amd64.deb",
-            "downloads": 395
+            "downloads": 414
           },
           {
             "filename": "SFL-1.14.9-arm64.deb",
             "size": 104658490,
             "size_formatted": "99.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-arm64.deb",
-            "downloads": 124
+            "downloads": 127
           },
           {
             "filename": "SFL-1.14.9-armv7l.deb",
             "size": 109624550,
             "size_formatted": "104.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-armv7l.deb",
-            "downloads": 86
+            "downloads": 89
           },
           {
             "filename": "SFL-1.14.9-armv7l.pkg.tar.zst",
             "size": 123387392,
             "size_formatted": "117.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-armv7l.pkg.tar.zst",
-            "downloads": 78
+            "downloads": 80
           },
           {
             "filename": "SFL-1.14.9-armv7l.rpm",
             "size": 109638177,
             "size_formatted": "104.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-armv7l.rpm",
-            "downloads": 74
+            "downloads": 76
           },
           {
             "filename": "SFL-1.14.9-x64.pkg.tar.zst",
             "size": 122626649,
             "size_formatted": "116.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-x64.pkg.tar.zst",
-            "downloads": 131
+            "downloads": 137
           },
           {
             "filename": "SFL-1.14.9-x86_64.rpm",
             "size": 113064345,
             "size_formatted": "107.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFL-1.14.9-x86_64.rpm",
-            "downloads": 160
+            "downloads": 180
           },
           {
             "filename": "SFM-1.14.9-Apple.pkg",
             "size": 48719854,
             "size_formatted": "46.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Apple.pkg",
-            "downloads": 2057
+            "downloads": 2144
           },
           {
             "filename": "SFM-1.14.9-Intel.pkg",
             "size": 57309773,
             "size_formatted": "54.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Intel.pkg",
-            "downloads": 294
+            "downloads": 316
           },
           {
             "filename": "SFM-1.14.9-Universal.pkg",
             "size": 104664074,
             "size_formatted": "99.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Universal.pkg",
-            "downloads": 2692
+            "downloads": 2842
           },
           {
             "filename": "SFM-1.14.9.dSYMs.zip",
             "size": 30303006,
             "size_formatted": "28.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9.dSYMs.zip",
-            "downloads": 93
+            "downloads": 96
           },
           {
             "filename": "SFW-1.14.9-arm64.exe",
             "size": 118658272,
             "size_formatted": "113.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFW-1.14.9-arm64.exe",
-            "downloads": 267
+            "downloads": 273
           },
           {
             "filename": "SFW-1.14.9-x64.exe",
             "size": 115598856,
             "size_formatted": "110.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFW-1.14.9-x64.exe",
-            "downloads": 4676
+            "downloads": 4899
           },
           {
             "filename": "SFW-1.14.9-x86.exe",
             "size": 99415040,
             "size_formatted": "94.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFW-1.14.9-x86.exe",
-            "downloads": 225
+            "downloads": 235
           },
           {
             "filename": "sing-box-1.14.9-android-386.tar.gz",
             "size": 28653601,
             "size_formatted": "27.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-386.tar.gz",
-            "downloads": 103
+            "downloads": 105
           },
           {
             "filename": "sing-box-1.14.9-android-amd64.tar.gz",
             "size": 27733410,
             "size_formatted": "26.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-amd64.tar.gz",
-            "downloads": 338
+            "downloads": 358
           },
           {
             "filename": "sing-box-1.14.9-android-arm.tar.gz",
             "size": 26330641,
             "size_formatted": "25.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-arm.tar.gz",
-            "downloads": 351
+            "downloads": 373
           },
           {
             "filename": "sing-box-1.14.9-android-arm64.tar.gz",
             "size": 25803887,
             "size_formatted": "24.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-android-arm64.tar.gz",
-            "downloads": 1805
+            "downloads": 1899
           },
           {
             "filename": "sing-box-1.14.9-darwin-amd64-legacy-macos-10.13.tar.gz",
             "size": 26320477,
             "size_formatted": "25.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-darwin-amd64-legacy-macos-10.13.tar.gz",
-            "downloads": 195
+            "downloads": 202
           },
           {
             "filename": "sing-box-1.14.9-darwin-amd64.tar.gz",
             "size": 31851050,
             "size_formatted": "30.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-darwin-amd64.tar.gz",
-            "downloads": 3159
+            "downloads": 3338
           },
           {
             "filename": "sing-box-1.14.9-darwin-arm64.tar.gz",
             "size": 29489461,
             "size_formatted": "28.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-darwin-arm64.tar.gz",
-            "downloads": 12791
+            "downloads": 13641
           },
           {
             "filename": "sing-box-1.14.9-linux-386-glibc.tar.gz",
             "size": 31571823,
             "size_formatted": "30.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-386-glibc.tar.gz",
-            "downloads": 1198
+            "downloads": 1280
           },
           {
             "filename": "sing-box-1.14.9-linux-386-musl.tar.gz",
             "size": 31584551,
             "size_formatted": "30.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-386-musl.tar.gz",
-            "downloads": 118
+            "downloads": 126
           },
           {
             "filename": "sing-box-1.14.9-linux-386-softfloat.tar.gz",
             "size": 25996046,
             "size_formatted": "24.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-386-softfloat.tar.gz",
-            "downloads": 73
+            "downloads": 75
           },
           {
             "filename": "sing-box-1.14.9-linux-386.tar.gz",
             "size": 25988707,
             "size_formatted": "24.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-386.tar.gz",
-            "downloads": 130
+            "downloads": 133
           },
           {
             "filename": "sing-box-1.14.9-linux-amd64-glibc.tar.gz",
             "size": 32917425,
             "size_formatted": "31.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-amd64-glibc.tar.gz",
-            "downloads": 2452
+            "downloads": 2625
           },
           {
             "filename": "sing-box-1.14.9-linux-amd64-musl.tar.gz",
             "size": 32942368,
             "size_formatted": "31.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-amd64-musl.tar.gz",
-            "downloads": 8058
+            "downloads": 8454
           },
           {
             "filename": "sing-box-1.14.9-linux-amd64.tar.gz",
             "size": 32066841,
             "size_formatted": "30.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-amd64.tar.gz",
-            "downloads": 63879
+            "downloads": 68264
           },
           {
             "filename": "sing-box-1.14.9-linux-arm64-glibc.tar.gz",
             "size": 30077698,
             "size_formatted": "28.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-arm64-glibc.tar.gz",
-            "downloads": 1055
+            "downloads": 1112
           },
           {
             "filename": "sing-box-1.14.9-linux-arm64-musl.tar.gz",
             "size": 30115024,
             "size_formatted": "28.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-arm64-musl.tar.gz",
-            "downloads": 4965
+            "downloads": 5233
           },
           {
             "filename": "sing-box-1.14.9-linux-arm64.tar.gz",
             "size": 29467651,
             "size_formatted": "28.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-arm64.tar.gz",
-            "downloads": 3838
+            "downloads": 4125
           },
           {
             "filename": "sing-box-1.14.9-linux-armv5.tar.gz",
             "size": 25549066,
             "size_formatted": "24.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-armv5.tar.gz",
-            "downloads": 118
+            "downloads": 124
           },
           {
             "filename": "sing-box-1.14.9-linux-armv6.tar.gz",
             "size": 25539373,
             "size_formatted": "24.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-armv6.tar.gz",
-            "downloads": 81
+            "downloads": 85
           },
           {
             "filename": "sing-box-1.14.9-linux-armv7-glibc.tar.gz",
             "size": 30224676,
             "size_formatted": "28.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-armv7-glibc.tar.gz",
-            "downloads": 208
+            "downloads": 214
           },
           {
             "filename": "sing-box-1.14.9-linux-armv7-musl.tar.gz",
             "size": 30250895,
             "size_formatted": "28.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-armv7-musl.tar.gz",
-            "downloads": 744
+            "downloads": 783
           },
           {
             "filename": "sing-box-1.14.9-linux-armv7.tar.gz",
             "size": 25506677,
             "size_formatted": "24.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-armv7.tar.gz",
-            "downloads": 559
+            "downloads": 577
           },
           {
             "filename": "sing-box-1.14.9-linux-loong64-glibc.tar.gz",
             "size": 31751490,
             "size_formatted": "30.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-loong64-glibc.tar.gz",
-            "downloads": 72
+            "downloads": 74
           },
           {
             "filename": "sing-box-1.14.9-linux-loong64-musl.tar.gz",
             "size": 31779544,
             "size_formatted": "30.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-loong64-musl.tar.gz",
-            "downloads": 73
+            "downloads": 75
           },
           {
             "filename": "sing-box-1.14.9-linux-loong64.tar.gz",
             "size": 26408022,
             "size_formatted": "25.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-loong64.tar.gz",
-            "downloads": 103
+            "downloads": 106
           },
           {
             "filename": "sing-box-1.14.9-linux-mips-softfloat.tar.gz",
             "size": 24770685,
             "size_formatted": "23.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mips-softfloat.tar.gz",
-            "downloads": 99
+            "downloads": 103
           },
           {
             "filename": "sing-box-1.14.9-linux-mips64-softfloat.tar.gz",
             "size": 24131492,
             "size_formatted": "23.0 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mips64-softfloat.tar.gz",
-            "downloads": 73
+            "downloads": 76
           },
           {
             "filename": "sing-box-1.14.9-linux-mips64le-glibc.tar.gz",
             "size": 29365318,
             "size_formatted": "28.0 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mips64le-glibc.tar.gz",
-            "downloads": 72
+            "downloads": 76
           },
           {
             "filename": "sing-box-1.14.9-linux-mips64le-softfloat.tar.gz",
             "size": 23554064,
             "size_formatted": "22.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mips64le-softfloat.tar.gz",
-            "downloads": 73
+            "downloads": 76
           },
           {
             "filename": "sing-box-1.14.9-linux-mips64le.tar.gz",
             "size": 23548147,
             "size_formatted": "22.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mips64le.tar.gz",
-            "downloads": 72
+            "downloads": 76
           },
           {
             "filename": "sing-box-1.14.9-linux-mipsle-glibc.tar.gz",
             "size": 30502629,
             "size_formatted": "29.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mipsle-glibc.tar.gz",
-            "downloads": 81
+            "downloads": 86
           },
           {
             "filename": "sing-box-1.14.9-linux-mipsle-softfloat-musl.tar.gz",
             "size": 30519125,
             "size_formatted": "29.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mipsle-softfloat-musl.tar.gz",
-            "downloads": 246
+            "downloads": 268
           },
           {
             "filename": "sing-box-1.14.9-linux-mipsle-softfloat.tar.gz",
             "size": 24254172,
             "size_formatted": "23.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mipsle-softfloat.tar.gz",
-            "downloads": 158
+            "downloads": 167
           },
           {
             "filename": "sing-box-1.14.9-linux-mipsle.tar.gz",
             "size": 24256731,
             "size_formatted": "23.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-mipsle.tar.gz",
-            "downloads": 82
+            "downloads": 85
           },
           {
             "filename": "sing-box-1.14.9-linux-ppc64le.tar.gz",
             "size": 25050466,
             "size_formatted": "23.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-ppc64le.tar.gz",
-            "downloads": 73
+            "downloads": 76
           },
           {
             "filename": "sing-box-1.14.9-linux-riscv64-glibc.tar.gz",
             "size": 30765249,
             "size_formatted": "29.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-riscv64-glibc.tar.gz",
-            "downloads": 75
+            "downloads": 78
           },
           {
             "filename": "sing-box-1.14.9-linux-riscv64-musl.tar.gz",
             "size": 30799259,
             "size_formatted": "29.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-riscv64-musl.tar.gz",
-            "downloads": 85
+            "downloads": 89
           },
           {
             "filename": "sing-box-1.14.9-linux-riscv64.tar.gz",
             "size": 25865162,
             "size_formatted": "24.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-riscv64.tar.gz",
-            "downloads": 113
+            "downloads": 117
           },
           {
             "filename": "sing-box-1.14.9-linux-s390x.tar.gz",
             "size": 27027506,
             "size_formatted": "25.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-linux-s390x.tar.gz",
-            "downloads": 80
+            "downloads": 82
           },
           {
             "filename": "sing-box-1.14.9-windows-386-legacy-windows-7.zip",
             "size": 26114435,
             "size_formatted": "24.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-386-legacy-windows-7.zip",
-            "downloads": 165
+            "downloads": 167
           },
           {
             "filename": "sing-box-1.14.9-windows-386.zip",
             "size": 26843688,
             "size_formatted": "25.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-386.zip",
-            "downloads": 479
+            "downloads": 503
           },
           {
             "filename": "sing-box-1.14.9-windows-amd64-legacy-windows-7.zip",
             "size": 27183811,
             "size_formatted": "25.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64-legacy-windows-7.zip",
-            "downloads": 665
+            "downloads": 691
           },
           {
             "filename": "sing-box-1.14.9-windows-amd64.zip",
             "size": 33253213,
             "size_formatted": "31.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64.zip",
-            "downloads": 120922
+            "downloads": 127395
           },
           {
             "filename": "sing-box-1.14.9-windows-arm64.zip",
             "size": 29745918,
             "size_formatted": "28.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-arm64.zip",
-            "downloads": 661
+            "downloads": 689
           },
           {
             "filename": "sing-box_1.14.9_linux_aarch64.apk",
             "size": 29907117,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_aarch64.apk",
-            "downloads": 388
+            "downloads": 441
           },
           {
             "filename": "sing-box_1.14.9_linux_aarch64.pkg.tar.zst",
             "size": 28990917,
             "size_formatted": "27.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_aarch64.pkg.tar.zst",
-            "downloads": 77
+            "downloads": 79
           },
           {
             "filename": "sing-box_1.14.9_linux_aarch64.rpm",
             "size": 29915997,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_aarch64.rpm",
-            "downloads": 76
+            "downloads": 81
           },
           {
             "filename": "sing-box_1.14.9_linux_amd64.deb",
             "size": 32717694,
             "size_formatted": "31.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_amd64.deb",
-            "downloads": 12662
+            "downloads": 13375
           },
           {
             "filename": "sing-box_1.14.9_linux_arm64.deb",
             "size": 29950254,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_arm64.deb",
-            "downloads": 538
+            "downloads": 588
           },
           {
             "filename": "sing-box_1.14.9_linux_armel.deb",
             "size": 25348622,
             "size_formatted": "24.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_armel.deb",
-            "downloads": 75
+            "downloads": 78
           },
           {
             "filename": "sing-box_1.14.9_linux_armhf.deb",
             "size": 30058762,
             "size_formatted": "28.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_armhf.deb",
-            "downloads": 80
+            "downloads": 84
           },
           {
             "filename": "sing-box_1.14.9_linux_armv6hl.rpm",
             "size": 25288579,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_armv6hl.rpm",
-            "downloads": 65
+            "downloads": 66
           },
           {
             "filename": "sing-box_1.14.9_linux_armv7.apk",
             "size": 29989120,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_armv7.apk",
-            "downloads": 114
+            "downloads": 118
           },
           {
             "filename": "sing-box_1.14.9_linux_armv7hl.pkg.tar.zst",
             "size": 29207914,
             "size_formatted": "27.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_armv7hl.pkg.tar.zst",
-            "downloads": 67
+            "downloads": 69
           },
           {
             "filename": "sing-box_1.14.9_linux_armv7hl.rpm",
             "size": 29996480,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_armv7hl.rpm",
-            "downloads": 64
+            "downloads": 66
           },
           {
             "filename": "sing-box_1.14.9_linux_i386.deb",
             "size": 31364398,
             "size_formatted": "29.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_i386.deb",
-            "downloads": 75
+            "downloads": 77
           },
           {
             "filename": "sing-box_1.14.9_linux_i386.rpm",
             "size": 31286989,
             "size_formatted": "29.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_i386.rpm",
-            "downloads": 64
+            "downloads": 65
           },
           {
             "filename": "sing-box_1.14.9_linux_loongarch64.apk",
             "size": 31505342,
             "size_formatted": "30.0 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_loongarch64.apk",
-            "downloads": 108
+            "downloads": 111
           },
           {
             "filename": "sing-box_1.14.9_linux_loongarch64.deb",
             "size": 31580572,
             "size_formatted": "30.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_loongarch64.deb",
-            "downloads": 71
+            "downloads": 73
           },
           {
             "filename": "sing-box_1.14.9_linux_loongarch64.rpm",
             "size": 31515739,
             "size_formatted": "30.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_loongarch64.rpm",
-            "downloads": 64
+            "downloads": 65
           },
           {
             "filename": "sing-box_1.14.9_linux_mips64el.deb",
             "size": 29120888,
             "size_formatted": "27.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_mips64el.deb",
-            "downloads": 70
+            "downloads": 73
           },
           {
             "filename": "sing-box_1.14.9_linux_mips64el.rpm",
             "size": 29002750,
             "size_formatted": "27.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_mips64el.rpm",
-            "downloads": 64
+            "downloads": 66
           },
           {
             "filename": "sing-box_1.14.9_linux_mipsel.deb",
             "size": 30297986,
             "size_formatted": "28.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_mipsel.deb",
-            "downloads": 70
+            "downloads": 73
           },
           {
             "filename": "sing-box_1.14.9_linux_mipsel.rpm",
             "size": 30174666,
             "size_formatted": "28.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_mipsel.rpm",
-            "downloads": 63
+            "downloads": 65
           },
           {
             "filename": "sing-box_1.14.9_linux_ppc64el.deb",
             "size": 24892020,
             "size_formatted": "23.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_ppc64el.deb",
-            "downloads": 70
+            "downloads": 73
           },
           {
             "filename": "sing-box_1.14.9_linux_ppc64le.rpm",
             "size": 24802893,
             "size_formatted": "23.7 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_ppc64le.rpm",
-            "downloads": 63
+            "downloads": 65
           },
           {
             "filename": "sing-box_1.14.9_linux_riscv64.apk",
             "size": 30618450,
             "size_formatted": "29.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_riscv64.apk",
-            "downloads": 114
+            "downloads": 118
           },
           {
             "filename": "sing-box_1.14.9_linux_riscv64.deb",
             "size": 30647072,
             "size_formatted": "29.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_riscv64.deb",
-            "downloads": 73
+            "downloads": 76
           },
           {
             "filename": "sing-box_1.14.9_linux_riscv64.rpm",
             "size": 30627799,
             "size_formatted": "29.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_riscv64.rpm",
-            "downloads": 64
+            "downloads": 66
           },
           {
             "filename": "sing-box_1.14.9_linux_s390x.deb",
             "size": 26570278,
             "size_formatted": "25.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_s390x.deb",
-            "downloads": 71
+            "downloads": 73
           },
           {
             "filename": "sing-box_1.14.9_linux_s390x.rpm",
             "size": 26497921,
             "size_formatted": "25.3 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_s390x.rpm",
-            "downloads": 63
+            "downloads": 64
           },
           {
             "filename": "sing-box_1.14.9_linux_x86.apk",
             "size": 31280367,
             "size_formatted": "29.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_x86.apk",
-            "downloads": 114
+            "downloads": 119
           },
           {
             "filename": "sing-box_1.14.9_linux_x86_64.apk",
             "size": 32643793,
             "size_formatted": "31.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_x86_64.apk",
-            "downloads": 186
+            "downloads": 195
           },
           {
             "filename": "sing-box_1.14.9_linux_x86_64.pkg.tar.zst",
             "size": 31830733,
             "size_formatted": "30.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_x86_64.pkg.tar.zst",
-            "downloads": 102
+            "downloads": 105
           },
           {
             "filename": "sing-box_1.14.9_linux_x86_64.rpm",
             "size": 32651795,
             "size_formatted": "31.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_x86_64.rpm",
-            "downloads": 317
+            "downloads": 350
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_cortex-a53.apk",
             "size": 29906686,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_cortex-a53.apk",
-            "downloads": 652
+            "downloads": 722
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_cortex-a53.ipk",
             "size": 29857599,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_cortex-a53.ipk",
-            "downloads": 270
+            "downloads": 277
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_cortex-a72.apk",
             "size": 29906685,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_cortex-a72.apk",
-            "downloads": 117
+            "downloads": 123
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_cortex-a72.ipk",
             "size": 29857600,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_cortex-a72.ipk",
-            "downloads": 60
+            "downloads": 64
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_cortex-a76.apk",
             "size": 29906684,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_cortex-a76.apk",
-            "downloads": 117
+            "downloads": 123
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_cortex-a76.ipk",
             "size": 29857596,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_cortex-a76.ipk",
-            "downloads": 60
+            "downloads": 65
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_generic.apk",
             "size": 29906714,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_generic.apk",
-            "downloads": 198
+            "downloads": 204
           },
           {
             "filename": "sing-box_1.14.9_openwrt_aarch64_generic.ipk",
             "size": 29857594,
             "size_formatted": "28.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_aarch64_generic.ipk",
-            "downloads": 148
+            "downloads": 152
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_arm1176jzf-s_vfp.apk",
             "size": 25282403,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_arm1176jzf-s_vfp.apk",
-            "downloads": 110
+            "downloads": 115
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_arm1176jzf-s_vfp.ipk",
             "size": 25300757,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_arm1176jzf-s_vfp.ipk",
-            "downloads": 55
+            "downloads": 56
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_arm926ej-s.apk",
             "size": 25296009,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_arm926ej-s.apk",
-            "downloads": 107
+            "downloads": 110
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_arm926ej-s.ipk",
@@ -1450,7 +1450,7 @@
             "size": 29988877,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a15_neon-vfpv4.apk",
-            "downloads": 109
+            "downloads": 112
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a15_neon-vfpv4.ipk",
@@ -1464,7 +1464,7 @@
             "size": 29988872,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a5_vfpv4.apk",
-            "downloads": 109
+            "downloads": 112
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a5_vfpv4.ipk",
@@ -1478,7 +1478,7 @@
             "size": 25296010,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a7.apk",
-            "downloads": 110
+            "downloads": 113
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a7.ipk",
@@ -1492,7 +1492,7 @@
             "size": 29988867,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a7_neon-vfpv4.apk",
-            "downloads": 113
+            "downloads": 116
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a7_neon-vfpv4.ipk",
@@ -1506,7 +1506,7 @@
             "size": 29988873,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a7_vfpv4.apk",
-            "downloads": 109
+            "downloads": 112
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a7_vfpv4.ipk",
@@ -1520,7 +1520,7 @@
             "size": 29988872,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a8_vfpv3.apk",
-            "downloads": 106
+            "downloads": 109
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a8_vfpv3.ipk",
@@ -1534,21 +1534,21 @@
             "size": 25296009,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a9.apk",
-            "downloads": 113
+            "downloads": 116
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a9.ipk",
             "size": 25312493,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a9.ipk",
-            "downloads": 57
+            "downloads": 58
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a9_neon.apk",
             "size": 29988872,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a9_neon.apk",
-            "downloads": 109
+            "downloads": 112
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a9_neon.ipk",
@@ -1562,7 +1562,7 @@
             "size": 29988878,
             "size_formatted": "28.6 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_cortex-a9_vfpv3-d16.apk",
-            "downloads": 112
+            "downloads": 115
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_cortex-a9_vfpv3-d16.ipk",
@@ -1576,7 +1576,7 @@
             "size": 25295999,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_fa526.apk",
-            "downloads": 110
+            "downloads": 113
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_fa526.ipk",
@@ -1590,7 +1590,7 @@
             "size": 25296005,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_arm_xscale.apk",
-            "downloads": 106
+            "downloads": 109
           },
           {
             "filename": "sing-box_1.14.9_openwrt_arm_xscale.ipk",
@@ -1604,7 +1604,7 @@
             "size": 25707922,
             "size_formatted": "24.5 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_i386_pentium-mmx.apk",
-            "downloads": 107
+            "downloads": 110
           },
           {
             "filename": "sing-box_1.14.9_openwrt_i386_pentium-mmx.ipk",
@@ -1618,7 +1618,7 @@
             "size": 31279958,
             "size_formatted": "29.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_i386_pentium4.apk",
-            "downloads": 108
+            "downloads": 111
           },
           {
             "filename": "sing-box_1.14.9_openwrt_i386_pentium4.ipk",
@@ -1632,7 +1632,7 @@
             "size": 31505184,
             "size_formatted": "30.0 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_loongarch64_generic.apk",
-            "downloads": 111
+            "downloads": 114
           },
           {
             "filename": "sing-box_1.14.9_openwrt_loongarch64_generic.ipk",
@@ -1646,7 +1646,7 @@
             "size": 23250103,
             "size_formatted": "22.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mips64el_mips64r2.apk",
-            "downloads": 110
+            "downloads": 113
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mips64el_mips64r2.ipk",
@@ -1660,7 +1660,7 @@
             "size": 23505294,
             "size_formatted": "22.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mips64_mips64r2.apk",
-            "downloads": 106
+            "downloads": 109
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mips64_mips64r2.ipk",
@@ -1674,7 +1674,7 @@
             "size": 23505307,
             "size_formatted": "22.4 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mips64_octeonplus.apk",
-            "downloads": 110
+            "downloads": 113
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mips64_octeonplus.ipk",
@@ -1688,7 +1688,7 @@
             "size": 30166917,
             "size_formatted": "28.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mipsel_24kc.apk",
-            "downloads": 122
+            "downloads": 125
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mipsel_24kc.ipk",
@@ -1702,7 +1702,7 @@
             "size": 23963551,
             "size_formatted": "22.9 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mipsel_24kc_24kf.apk",
-            "downloads": 108
+            "downloads": 111
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mipsel_24kc_24kf.ipk",
@@ -1716,7 +1716,7 @@
             "size": 30166917,
             "size_formatted": "28.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mipsel_74kc.apk",
-            "downloads": 107
+            "downloads": 110
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mipsel_74kc.ipk",
@@ -1730,7 +1730,7 @@
             "size": 30166929,
             "size_formatted": "28.8 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mipsel_mips32.apk",
-            "downloads": 110
+            "downloads": 113
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mipsel_mips32.ipk",
@@ -1744,7 +1744,7 @@
             "size": 24191782,
             "size_formatted": "23.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mips_24kc.apk",
-            "downloads": 114
+            "downloads": 117
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mips_24kc.ipk",
@@ -1758,7 +1758,7 @@
             "size": 24191781,
             "size_formatted": "23.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mips_4kec.apk",
-            "downloads": 113
+            "downloads": 116
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mips_4kec.ipk",
@@ -1772,7 +1772,7 @@
             "size": 24191780,
             "size_formatted": "23.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_mips_mips32.apk",
-            "downloads": 119
+            "downloads": 122
           },
           {
             "filename": "sing-box_1.14.9_openwrt_mips_mips32.ipk",
@@ -1786,7 +1786,7 @@
             "size": 30618067,
             "size_formatted": "29.2 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_riscv64_generic.apk",
-            "downloads": 112
+            "downloads": 115
           },
           {
             "filename": "sing-box_1.14.9_openwrt_riscv64_generic.ipk",
@@ -1800,14 +1800,14 @@
             "size": 32643456,
             "size_formatted": "31.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_x86_64.apk",
-            "downloads": 313
+            "downloads": 321
           },
           {
             "filename": "sing-box_1.14.9_openwrt_x86_64.ipk",
             "size": 32631838,
             "size_formatted": "31.1 MB",
             "download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_x86_64.ipk",
-            "downloads": 242
+            "downloads": 248
           }
         ]
       }
@@ -1831,196 +1831,196 @@
             "size": 2569,
             "size_formatted": "2.5 KB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hashes.txt",
-            "downloads": 790
+            "downloads": 980
           },
           {
             "filename": "hysteria-android-386",
             "size": 24915088,
             "size_formatted": "23.8 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-android-386",
-            "downloads": 43
+            "downloads": 46
           },
           {
             "filename": "hysteria-android-amd64",
             "size": 25499432,
             "size_formatted": "24.3 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-android-amd64",
-            "downloads": 52
+            "downloads": 55
           },
           {
             "filename": "hysteria-android-arm64",
             "size": 23406960,
             "size_formatted": "22.3 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-android-arm64",
-            "downloads": 100
+            "downloads": 118
           },
           {
             "filename": "hysteria-android-armv7",
             "size": 24726996,
             "size_formatted": "23.6 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-android-armv7",
-            "downloads": 54
+            "downloads": 57
           },
           {
             "filename": "hysteria-darwin-amd64",
             "size": 25429328,
             "size_formatted": "24.3 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-darwin-amd64",
-            "downloads": 45
+            "downloads": 52
           },
           {
             "filename": "hysteria-darwin-amd64-avx",
             "size": 25404752,
             "size_formatted": "24.2 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-darwin-amd64-avx",
-            "downloads": 27
+            "downloads": 28
           },
           {
             "filename": "hysteria-darwin-arm64",
             "size": 23583970,
             "size_formatted": "22.5 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-darwin-arm64",
-            "downloads": 262
+            "downloads": 373
           },
           {
             "filename": "hysteria-freebsd-386",
             "size": 22950058,
             "size_formatted": "21.9 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-freebsd-386",
-            "downloads": 25
+            "downloads": 26
           },
           {
             "filename": "hysteria-freebsd-amd64",
             "size": 24518826,
             "size_formatted": "23.4 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-freebsd-amd64",
-            "downloads": 35
+            "downloads": 37
           },
           {
             "filename": "hysteria-freebsd-amd64-avx",
             "size": 24494250,
             "size_formatted": "23.4 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-freebsd-amd64-avx",
-            "downloads": 22
+            "downloads": 25
           },
           {
             "filename": "hysteria-freebsd-arm",
             "size": 23134378,
             "size_formatted": "22.1 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-freebsd-arm",
-            "downloads": 20
+            "downloads": 21
           },
           {
             "filename": "hysteria-freebsd-arm64",
             "size": 22610090,
             "size_formatted": "21.6 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-freebsd-arm64",
-            "downloads": 23
+            "downloads": 24
           },
           {
             "filename": "hysteria-linux-386",
             "size": 23908512,
             "size_formatted": "22.8 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-386",
-            "downloads": 239
+            "downloads": 332
           },
           {
             "filename": "hysteria-linux-amd64",
             "size": 25333920,
             "size_formatted": "24.2 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-amd64",
-            "downloads": 5758
+            "downloads": 7576
           },
           {
             "filename": "hysteria-linux-amd64-avx",
             "size": 25309344,
             "size_formatted": "24.1 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-amd64-avx",
-            "downloads": 250
+            "downloads": 271
           },
           {
             "filename": "hysteria-linux-arm",
             "size": 23855264,
             "size_formatted": "22.8 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-arm",
-            "downloads": 69
+            "downloads": 80
           },
           {
             "filename": "hysteria-linux-arm64",
             "size": 23396512,
             "size_formatted": "22.3 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-arm64",
-            "downloads": 921
+            "downloads": 1252
           },
           {
             "filename": "hysteria-linux-armv5",
             "size": 23986336,
             "size_formatted": "22.9 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-armv5",
-            "downloads": 28
+            "downloads": 29
           },
           {
             "filename": "hysteria-linux-loong64",
             "size": 24838304,
             "size_formatted": "23.7 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-loong64",
-            "downloads": 21
+            "downloads": 22
           },
           {
             "filename": "hysteria-linux-mipsle",
             "size": 27066559,
             "size_formatted": "25.8 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-mipsle",
-            "downloads": 45
+            "downloads": 56
           },
           {
             "filename": "hysteria-linux-mipsle-sf",
             "size": 27132095,
             "size_formatted": "25.9 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-mipsle-sf",
-            "downloads": 32
+            "downloads": 35
           },
           {
             "filename": "hysteria-linux-riscv64",
             "size": 22216864,
             "size_formatted": "21.2 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-riscv64",
-            "downloads": 22
+            "downloads": 24
           },
           {
             "filename": "hysteria-linux-s390x",
             "size": 25821344,
             "size_formatted": "24.6 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-linux-s390x",
-            "downloads": 21
+            "downloads": 22
           },
           {
             "filename": "hysteria-windows-386.exe",
             "size": 24541184,
             "size_formatted": "23.4 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-windows-386.exe",
-            "downloads": 235
+            "downloads": 266
           },
           {
             "filename": "hysteria-windows-amd64-avx.exe",
             "size": 25813504,
             "size_formatted": "24.6 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-windows-amd64-avx.exe",
-            "downloads": 71
+            "downloads": 86
           },
           {
             "filename": "hysteria-windows-amd64.exe",
             "size": 25834496,
             "size_formatted": "24.6 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-windows-amd64.exe",
-            "downloads": 716
+            "downloads": 1000
           },
           {
             "filename": "hysteria-windows-arm64.exe",
             "size": 23296000,
             "size_formatted": "22.2 MB",
             "download_url": "https://github.com/HyNetworks/hysteria/releases/download/app/v2.14.1/hysteria-windows-arm64.exe",
-            "downloads": 44
+            "downloads": 63
           }
         ]
       }
@@ -2044,28 +2044,28 @@
             "size": 13133288,
             "size_formatted": "12.5 MB",
             "download_url": "https://github.com/MatsuriDayo/nekoray/releases/download/4.0.1/nekoray-4.0.1-2024-12-12-debian-x64.deb",
-            "downloads": 282775
+            "downloads": 282800
           },
           {
             "filename": "nekoray-4.0.1-2024-12-12-linux-x64.AppImage",
             "size": 44811456,
             "size_formatted": "42.7 MB",
             "download_url": "https://github.com/MatsuriDayo/nekoray/releases/download/4.0.1/nekoray-4.0.1-2024-12-12-linux-x64.AppImage",
-            "downloads": 121926
+            "downloads": 121936
           },
           {
             "filename": "nekoray-4.0.1-2024-12-12-linux64.zip",
             "size": 45641726,
             "size_formatted": "43.5 MB",
             "download_url": "https://github.com/MatsuriDayo/nekoray/releases/download/4.0.1/nekoray-4.0.1-2024-12-12-linux64.zip",
-            "downloads": 160719
+            "downloads": 160735
           },
           {
             "filename": "nekoray-4.0.1-2024-12-12-windows64.zip",
             "size": 41719145,
             "size_formatted": "39.8 MB",
             "download_url": "https://github.com/MatsuriDayo/nekoray/releases/download/4.0.1/nekoray-4.0.1-2024-12-12-windows64.zip",
-            "downloads": 1963455
+            "downloads": 1963707
           }
         ]
       }
@@ -2089,35 +2089,35 @@
             "size": 41224587,
             "size_formatted": "39.3 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-windows32-installer.exe",
-            "downloads": 7986
+            "downloads": 7999
           },
           {
             "filename": "nekobox-5.11.28.3-windows32.zip",
             "size": 41002695,
             "size_formatted": "39.1 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-windows32.zip",
-            "downloads": 1481
+            "downloads": 1482
           },
           {
             "filename": "nekobox-5.11.28.3-windows64.zip",
             "size": 45094780,
             "size_formatted": "43.0 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-windows64.zip",
-            "downloads": 19338
+            "downloads": 19371
           },
           {
             "filename": "nekobox-5.11.28.3-windows64-installer.exe",
             "size": 45321616,
             "size_formatted": "43.2 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-windows64-installer.exe",
-            "downloads": 29850
+            "downloads": 29914
           },
           {
             "filename": "nekobox-5.11.28.3-windows-arm64-installer.exe",
             "size": 44216639,
             "size_formatted": "42.2 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-windows-arm64-installer.exe",
-            "downloads": 1804
+            "downloads": 1810
           },
           {
             "filename": "nekobox-5.11.28.3-windows-arm64.zip",
@@ -2138,21 +2138,21 @@
             "size": 58001816,
             "size_formatted": "55.3 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-linux-arm64.tar.gz",
-            "downloads": 1081
+            "downloads": 1082
           },
           {
             "filename": "nekobox-5.11.28.3-aarch64-linux.AppImage",
             "size": 52251144,
             "size_formatted": "49.8 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-aarch64-linux.AppImage",
-            "downloads": 849
+            "downloads": 850
           },
           {
             "filename": "nekobox-5.11.28.3-x86_64-linux.AppImage",
             "size": 54626808,
             "size_formatted": "52.1 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-5.11.28.3-x86_64-linux.AppImage",
-            "downloads": 4643
+            "downloads": 4648
           },
           {
             "filename": "nekobox-5.11.28.3-linux-amd64.tar.gz",
@@ -2173,7 +2173,7 @@
             "size": 12480716,
             "size_formatted": "11.9 MB",
             "download_url": "https://github.com/qr243vbi/nekobox/releases/download/5.11.28.3/nekobox-unified-source-5.11.28.3.tar.xz",
-            "downloads": 4733
+            "downloads": 4738
           },
           {
             "filename": "nekobox-5.11.28.3-i686-linux.AppImage",
@@ -2211,14 +2211,14 @@
             "size": 26207176,
             "size_formatted": "25.0 MB",
             "download_url": "https://github.com/shadowsocks/shadowsocks-android/releases/download/v5.3.5-nightly/shadowsocks-5.3.5-nightly.apk",
-            "downloads": 62583
+            "downloads": 62671
           },
           {
             "filename": "shadowsocks-tv-5.3.5-nightly.apk",
             "size": 15435752,
             "size_formatted": "14.7 MB",
             "download_url": "https://github.com/shadowsocks/shadowsocks-android/releases/download/v5.3.5-nightly/shadowsocks-tv-5.3.5-nightly.apk",
-            "downloads": 12271
+            "downloads": 12293
           }
         ]
       }
@@ -2242,28 +2242,28 @@
             "size": 18773863,
             "size_formatted": "17.9 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-android-arm64-v8a.zip",
-            "downloads": 8920
+            "downloads": 8930
           },
           {
             "filename": "v2ray-dragonfly-64.zip",
             "size": 18870257,
             "size_formatted": "18.0 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-dragonfly-64.zip",
-            "downloads": 2045
+            "downloads": 2051
           },
           {
             "filename": "v2ray-extra.zip",
             "size": 296846,
             "size_formatted": "289.9 KB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-extra.zip",
-            "downloads": 1834
+            "downloads": 1837
           },
           {
             "filename": "v2ray-freebsd-32.zip",
             "size": 18238120,
             "size_formatted": "17.4 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-freebsd-32.zip",
-            "downloads": 1042
+            "downloads": 1045
           },
           {
             "filename": "v2ray-freebsd-64.zip",
@@ -2298,21 +2298,21 @@
             "size": 18392999,
             "size_formatted": "17.5 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-32.zip",
-            "downloads": 4715
+            "downloads": 4762
           },
           {
             "filename": "v2ray-linux-64-pie.zip",
             "size": 20310018,
             "size_formatted": "19.4 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-64-pie.zip",
-            "downloads": 1749
+            "downloads": 1750
           },
           {
             "filename": "v2ray-linux-64.zip",
             "size": 19386738,
             "size_formatted": "18.5 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-64.zip",
-            "downloads": 346272
+            "downloads": 347218
           },
           {
             "filename": "v2ray-linux-arm32-v5.zip",
@@ -2333,21 +2333,21 @@
             "size": 18287507,
             "size_formatted": "17.4 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm32-v7a.zip",
-            "downloads": 915
+            "downloads": 916
           },
           {
             "filename": "v2ray-linux-arm64-v8a-pie.zip",
             "size": 18842615,
             "size_formatted": "18.0 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm64-v8a-pie.zip",
-            "downloads": 2321
+            "downloads": 2323
           },
           {
             "filename": "v2ray-linux-arm64-v8a.zip",
             "size": 17930791,
             "size_formatted": "17.1 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-arm64-v8a.zip",
-            "downloads": 8127
+            "downloads": 8170
           },
           {
             "filename": "v2ray-linux-loong64.zip",
@@ -2368,7 +2368,7 @@
             "size": 17535667,
             "size_formatted": "16.7 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-linux-mips32le.zip",
-            "downloads": 456
+            "downloads": 457
           },
           {
             "filename": "v2ray-linux-mips64.zip",
@@ -2396,14 +2396,14 @@
             "size": 19509781,
             "size_formatted": "18.6 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-macos-64.zip",
-            "downloads": 3257
+            "downloads": 3267
           },
           {
             "filename": "v2ray-macos-arm64-v8a.zip",
             "size": 18358846,
             "size_formatted": "17.5 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-macos-arm64-v8a.zip",
-            "downloads": 3637
+            "downloads": 3644
           },
           {
             "filename": "v2ray-openbsd-32.zip",
@@ -2445,21 +2445,21 @@
             "size": 18739706,
             "size_formatted": "17.9 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-32.zip",
-            "downloads": 7118
+            "downloads": 7133
           },
           {
             "filename": "v2ray-windows-64.zip",
             "size": 19363950,
             "size_formatted": "18.5 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-64.zip",
-            "downloads": 41423
+            "downloads": 41591
           },
           {
             "filename": "v2ray-windows-arm64-v8a.zip",
             "size": 17736372,
             "size_formatted": "16.9 MB",
             "download_url": "https://github.com/v2fly/v2ray-core/releases/download/v5.53.0/v2ray-windows-arm64-v8a.zip",
-            "downloads": 2344
+            "downloads": 2349
           }
         ]
       }
@@ -2483,224 +2483,224 @@
             "size": 16900215,
             "size_formatted": "16.1 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-android-amd64.zip",
-            "downloads": 10532
+            "downloads": 10662
           },
           {
             "filename": "Xray-android-arm64-v8a.zip",
             "size": 15621040,
             "size_formatted": "14.9 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-android-arm64-v8a.zip",
-            "downloads": 17997
+            "downloads": 18199
           },
           {
             "filename": "Xray-freebsd-32.zip",
             "size": 15489529,
             "size_formatted": "14.8 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-32.zip",
-            "downloads": 914
+            "downloads": 923
           },
           {
             "filename": "Xray-freebsd-64.zip",
             "size": 16205981,
             "size_formatted": "15.5 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-64.zip",
-            "downloads": 40895
+            "downloads": 41254
           },
           {
             "filename": "Xray-freebsd-arm32-v7a.zip",
             "size": 15455002,
             "size_formatted": "14.7 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-arm32-v7a.zip",
-            "downloads": 837
+            "downloads": 840
           },
           {
             "filename": "Xray-freebsd-arm64-v8a.zip",
             "size": 14762847,
             "size_formatted": "14.1 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-freebsd-arm64-v8a.zip",
-            "downloads": 938
+            "downloads": 947
           },
           {
             "filename": "Xray-linux-32.zip",
             "size": 15985369,
             "size_formatted": "15.2 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-32.zip",
-            "downloads": 7823
+            "downloads": 7928
           },
           {
             "filename": "Xray-linux-64.zip",
             "size": 16754078,
             "size_formatted": "16.0 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip",
-            "downloads": 775535
+            "downloads": 783552
           },
           {
             "filename": "Xray-linux-arm32-v5.zip",
             "size": 15995406,
             "size_formatted": "15.3 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v5.zip",
-            "downloads": 3472
+            "downloads": 3537
           },
           {
             "filename": "Xray-linux-arm32-v6.zip",
             "size": 15986365,
             "size_formatted": "15.2 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v6.zip",
-            "downloads": 2968
+            "downloads": 3015
           },
           {
             "filename": "Xray-linux-arm32-v7a.zip",
             "size": 15967355,
             "size_formatted": "15.2 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm32-v7a.zip",
-            "downloads": 12457
+            "downloads": 12589
           },
           {
             "filename": "Xray-linux-arm64-v8a.zip",
             "size": 15231921,
             "size_formatted": "14.5 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-arm64-v8a.zip",
-            "downloads": 86484
+            "downloads": 87334
           },
           {
             "filename": "Xray-linux-loong64.zip",
             "size": 15850075,
             "size_formatted": "15.1 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-loong64.zip",
-            "downloads": 596
+            "downloads": 607
           },
           {
             "filename": "Xray-linux-mips32.zip",
             "size": 24865673,
             "size_formatted": "23.7 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips32.zip",
-            "downloads": 1470
+            "downloads": 1484
           },
           {
             "filename": "Xray-linux-mips32le.zip",
             "size": 24722238,
             "size_formatted": "23.6 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips32le.zip",
-            "downloads": 14112
+            "downloads": 14217
           },
           {
             "filename": "Xray-linux-mips64.zip",
             "size": 14829892,
             "size_formatted": "14.1 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips64.zip",
-            "downloads": 785
+            "downloads": 798
           },
           {
             "filename": "Xray-linux-mips64le.zip",
             "size": 14748938,
             "size_formatted": "14.1 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-mips64le.zip",
-            "downloads": 596
+            "downloads": 614
           },
           {
             "filename": "Xray-linux-ppc64.zip",
             "size": 15351423,
             "size_formatted": "14.6 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-ppc64.zip",
-            "downloads": 395
+            "downloads": 404
           },
           {
             "filename": "Xray-linux-ppc64le.zip",
             "size": 15330651,
             "size_formatted": "14.6 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-ppc64le.zip",
-            "downloads": 547
+            "downloads": 554
           },
           {
             "filename": "Xray-linux-riscv64.zip",
             "size": 15938762,
             "size_formatted": "15.2 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-riscv64.zip",
-            "downloads": 719
+            "downloads": 730
           },
           {
             "filename": "Xray-linux-s390x.zip",
             "size": 16301981,
             "size_formatted": "15.5 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-s390x.zip",
-            "downloads": 2278
+            "downloads": 2322
           },
           {
             "filename": "Xray-macos-64.zip",
             "size": 16509590,
             "size_formatted": "15.7 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-64.zip",
-            "downloads": 23901
+            "downloads": 24073
           },
           {
             "filename": "Xray-macos-arm64-v8a.zip",
             "size": 15319055,
             "size_formatted": "14.6 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-macos-arm64-v8a.zip",
-            "downloads": 68758
+            "downloads": 69448
           },
           {
             "filename": "Xray-openbsd-32.zip",
             "size": 15375866,
             "size_formatted": "14.7 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-32.zip",
-            "downloads": 334
+            "downloads": 337
           },
           {
             "filename": "Xray-openbsd-64.zip",
             "size": 16082256,
             "size_formatted": "15.3 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-64.zip",
-            "downloads": 376
+            "downloads": 379
           },
           {
             "filename": "Xray-openbsd-arm32-v7a.zip",
             "size": 15341531,
             "size_formatted": "14.6 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-arm32-v7a.zip",
-            "downloads": 354
+            "downloads": 357
           },
           {
             "filename": "Xray-openbsd-arm64-v8a.zip",
             "size": 14654316,
             "size_formatted": "14.0 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-openbsd-arm64-v8a.zip",
-            "downloads": 367
+            "downloads": 374
           },
           {
             "filename": "Xray-win7-32.zip",
             "size": 16381274,
             "size_formatted": "15.6 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-win7-32.zip",
-            "downloads": 909
+            "downloads": 920
           },
           {
             "filename": "Xray-win7-64.zip",
             "size": 16699142,
             "size_formatted": "15.9 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-win7-64.zip",
-            "downloads": 2681
+            "downloads": 2710
           },
           {
             "filename": "Xray-windows-32.zip",
             "size": 16380276,
             "size_formatted": "15.6 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-32.zip",
-            "downloads": 4541
+            "downloads": 4589
           },
           {
             "filename": "Xray-windows-64.zip",
             "size": 16697596,
             "size_formatted": "15.9 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-64.zip",
-            "downloads": 466654
+            "downloads": 471333
           },
           {
             "filename": "Xray-windows-arm64-v8a.zip",
             "size": 15008516,
             "size_formatted": "14.3 MB",
             "download_url": "https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-windows-arm64-v8a.zip",
-            "downloads": 2848
+            "downloads": 2879
           }
         ]
       }
@@ -2724,21 +2724,21 @@
             "size": 28011303,
             "size_formatted": "26.7 MB",
             "download_url": "https://github.com/anonvector/SlipNet/releases/download/v2.5.6/SlipNet-v2.5.6-full-release-arm64-v8a.apk",
-            "downloads": 9944
+            "downloads": 9968
           },
           {
             "filename": "SlipNet-v2.5.6-full-release-armeabi-v7a.apk",
             "size": 27235567,
             "size_formatted": "26.0 MB",
             "download_url": "https://github.com/anonvector/SlipNet/releases/download/v2.5.6/SlipNet-v2.5.6-full-release-armeabi-v7a.apk",
-            "downloads": 867
+            "downloads": 869
           },
           {
             "filename": "SlipNet-v2.5.6-full-release-universal.apk",
             "size": 60014082,
             "size_formatted": "57.2 MB",
             "download_url": "https://github.com/anonvector/SlipNet/releases/download/v2.5.6/SlipNet-v2.5.6-full-release-universal.apk",
-            "downloads": 3252
+            "downloads": 3262
           },
           {
             "filename": "SlipNet-v2.5.6-full-release-x86_64.apk",
@@ -2752,7 +2752,7 @@
             "size": 11757511,
             "size_formatted": "11.2 MB",
             "download_url": "https://github.com/anonvector/SlipNet/releases/download/v2.5.6/SlipNet-v2.5.6-lite-release-arm64-v8a.apk",
-            "downloads": 774
+            "downloads": 775
           },
           {
             "filename": "SlipNet-v2.5.6-lite-release-armeabi-v7a.apk",
@@ -2773,187 +2773,7 @@
             "size": 12441890,
             "size_formatted": "11.9 MB",
             "download_url": "https://github.com/anonvector/SlipNet/releases/download/v2.5.6/SlipNet-v2.5.6-lite-release-x86_64.apk",
-            "downloads": 224
-          }
-        ]
-      }
-    },
-    {
-      "id": "happ",
-      "name": "Happ",
-      "desc": "Proxy manager with Xray core (Android)",
-      "platform": "Android",
-      "repo": "Happ-proxy/happ-android",
-      "website": "https://github.com/Happ-proxy/happ-android",
-      "latest_version": {
-        "tag": "4.13.0",
-        "name": "4.13.0",
-        "release_date": "2026-11-27T06:30:10Z",
-        "release_url": "https://github.com/Happ-proxy/happ-android/releases/tag/4.13.0",
-        "changelog_preview": "* Updated UX/UI for VPN Settings & Excluded Routes screens\r\n* Improved text display options\r\n* Added basic subscriptions' User-Agent input validation\r\n* Fixed numbers formatting during export url generation\r\n* Fixed fragment export\r\n* Fixed statistics proxy speed calculation\r\n* Fixed several cases of subscriptions updates synchronization",
-        "assets": [
-          {
-            "filename": "Happ.apk",
-            "size": 69536902,
-            "size_formatted": "66.3 MB",
-            "download_url": "https://github.com/Happ-proxy/happ-android/releases/download/4.13.0/Happ.apk",
-            "downloads": 1069579
-          },
-          {
-            "filename": "Happ_beta.apk",
-            "size": 69536902,
-            "size_formatted": "66.3 MB",
-            "download_url": "https://github.com/Happ-proxy/happ-android/releases/download/4.13.0/Happ_beta.apk",
-            "downloads": 45927
-          }
-        ]
-      }
-    },
-    {
-      "id": "husi",
-      "name": "Husi",
-      "desc": "Amateurish proxy tool integration",
-      "platform": "Android",
-      "repo": "xchacha20-poly1305/husi",
-      "website": "https://github.com/xchacha20-poly1305/husi",
-      "latest_version": {
-        "tag": "v2.4.9",
-        "name": "v2.4.9",
-        "release_date": "2026-12-12T14:17:38Z",
-        "release_url": "https://github.com/xchacha20-poly1305/husi/releases/tag/v2.4.9",
-        "changelog_preview": "# 📝 Release Notes\r\n\r\n* MASQUE: Add WARP mode. **1**\r\n* MASQUE: Add static address.\r\n* Add IKEv2. **2**\r\n* JSON editor: add outbound/endpoint reference suggestion.\r\n* Fixes and improvements.\r\n\r\n**1**\r\n\r\nThe WARP's so-called \"MASQUE\" is not standard MASQUE protocol. Sing-box provides serval options to adapt it. Consider these options are rarely used, we bundled them into one option for \"WARP mode\".\r\n",
-        "assets": [
-          {
-            "filename": "husi-2.4.9-arm64-v8a.apk",
-            "size": 38915995,
-            "size_formatted": "37.1 MB",
-            "download_url": "https://github.com/xchacha20-poly1305/husi/releases/download/v2.4.9/husi-2.4.9-arm64-v8a.apk",
-            "downloads": 2675
-          },
-          {
-            "filename": "husi-2.4.9-armeabi-v7a.apk",
-            "size": 38978763,
-            "size_formatted": "37.2 MB",
-            "download_url": "https://github.com/xchacha20-poly1305/husi/releases/download/v2.4.9/husi-2.4.9-armeabi-v7a.apk",
-            "downloads": 88
-          },
-          {
-            "filename": "husi-2.4.9-x86.apk",
-            "size": 41902643,
-            "size_formatted": "40.0 MB",
-            "download_url": "https://github.com/xchacha20-poly1305/husi/releases/download/v2.4.9/husi-2.4.9-x86.apk",
-            "downloads": 47
-          },
-          {
-            "filename": "husi-2.4.9-x86_64.apk",
-            "size": 40884760,
-            "size_formatted": "39.0 MB",
-            "download_url": "https://github.com/xchacha20-poly1305/husi/releases/download/v2.4.9/husi-2.4.9-x86_64.apk",
-            "downloads": 55
-          }
-        ]
-      }
-    },
-    {
-      "id": "thefeed",
-      "name": "Thefeed",
-      "desc": "Android VPN client",
-      "platform": "Android",
-      "repo": "sartoopjj/thefeed",
-      "website": "https://github.com/sartoopjj/thefeed",
-      "latest_version": {
-        "tag": "v0.45.0",
-        "name": "v0.45.0",
-        "release_date": "2026-11-15T13:53:39Z",
-        "release_url": "https://github.com/sartoopjj/thefeed/releases/tag/v0.45.0",
-        "changelog_preview": "## Install\n\n[![Google Play](https://img.shields.io/badge/Google%20Play-Install-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.thefeed.android)\n[![TestFlight](https://img.shields.io/badge/iOS-TestFlight%20beta-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/J6bfxDdZ)\n\nAndroid and iOS install and update themselves through the store.\nEvery other platform downloads from the table below.\n\n## Down",
-        "assets": [
-          {
-            "filename": "thefeed-android-v0.45.0-arm64-v8a.apk",
-            "size": 12624171,
-            "size_formatted": "12.0 MB",
-            "download_url": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-android-v0.45.0-arm64-v8a.apk",
-            "downloads": 2497
-          },
-          {
-            "filename": "thefeed-android-v0.45.0-armeabi-v7a.apk",
-            "size": 12994117,
-            "size_formatted": "12.4 MB",
-            "download_url": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-android-v0.45.0-armeabi-v7a.apk",
-            "downloads": 204
-          },
-          {
-            "filename": "thefeed-android-v0.45.0-universal.apk",
-            "size": 37581569,
-            "size_formatted": "35.8 MB",
-            "download_url": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-android-v0.45.0-universal.apk",
-            "downloads": 2266
-          },
-          {
-            "filename": "thefeed-android-v0.45.0-x86.apk",
-            "size": 13782145,
-            "size_formatted": "13.1 MB",
-            "download_url": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-android-v0.45.0-x86.apk",
-            "downloads": 32
-          },
-          {
-            "filename": "thefeed-android-v0.45.0-x86_64.apk",
-            "size": 13261076,
-            "size_formatted": "12.6 MB",
-            "download_url": "https://github.com/sartoopjj/thefeed/releases/download/v0.45.0/thefeed-android-v0.45.0-x86_64.apk",
-            "downloads": 47
-          }
-        ]
-      }
-    },
-    {
-      "id": "masterdns",
-      "name": "Master DNS VPN",
-      "desc": "DNS changer & filtering bypass for Android",
-      "platform": "Android",
-      "repo": "Hidden-Node/MasterDnsVPN-AndroidClient",
-      "website": "https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient",
-      "latest_version": {
-        "tag": "v1.2.4",
-        "name": "Android Client v1.2.4 (based on Release v2026.05.10.180256-27c7e11)",
-        "release_date": "2026-05-18T20:49:31Z",
-        "release_url": "https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/releases/tag/v1.2.4",
-        "changelog_preview": "## What's Changed\r\n* fix(android): comment out boot TODO dormant and add a profile selecting feature by @AmirrezaFarnamTaheri in https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/pull/22\r\n* fix(android): harden profile validation and log buffering by @AmirrezaFarnamTaheri in https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/pull/21\r\n* feat(android): connect from quick settings tile by @AmirrezaFarnamTaheri in https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/pull/20\r\n* pe",
-        "assets": [
-          {
-            "filename": "masterdnsvpn-HN-1.2.4-arm64-v8a-release.apk",
-            "size": 11071388,
-            "size_formatted": "10.6 MB",
-            "download_url": "https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/releases/download/v1.2.4/masterdnsvpn-HN-1.2.4-arm64-v8a-release.apk",
-            "downloads": 3270
-          },
-          {
-            "filename": "masterdnsvpn-HN-1.2.4-armeabi-v7a-release.apk",
-            "size": 11261566,
-            "size_formatted": "10.7 MB",
-            "download_url": "https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/releases/download/v1.2.4/masterdnsvpn-HN-1.2.4-armeabi-v7a-release.apk",
-            "downloads": 355
-          },
-          {
-            "filename": "masterdnsvpn-HN-1.2.4-universal-release.apk",
-            "size": 38755649,
-            "size_formatted": "37.0 MB",
-            "download_url": "https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/releases/download/v1.2.4/masterdnsvpn-HN-1.2.4-universal-release.apk",
-            "downloads": 2080
-          },
-          {
-            "filename": "masterdnsvpn-HN-1.2.4-x86-release.apk",
-            "size": 11904829,
-            "size_formatted": "11.4 MB",
-            "download_url": "https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/releases/download/v1.2.4/masterdnsvpn-HN-1.2.4-x86-release.apk",
-            "downloads": 68
-          },
-          {
-            "filename": "masterdnsvpn-HN-1.2.4-x86_64-release.apk",
-            "size": 11677177,
-            "size_formatted": "11.1 MB",
-            "download_url": "https://github.com/Hidden-Node/MasterDnsVPN-AndroidClient/releases/download/v1.2.4/masterdnsvpn-HN-1.2.4-x86_64-release.apk",
-            "downloads": 67
+            "downloads": 225
           }
         ]
       }
